@@ -1,0 +1,405 @@
+ #box{
+    background-color: pink;
+    /* color: black; */
+
+
+} 
+/* .heading{
+    color: blueviolet;
+} */
+ /* h1,h2,h3{
+    color: red;
+ }
+ button{
+    background-color: aquamarine;
+    
+  } */
+ /* #meow{
+    text-align: center;
+    text-decoration:rgb(236, 145, 148) wavy underline;
+ }
+ p{
+    text-align: left;
+
+ }
+ a{
+    text-decoration: none;
+ } */ 
+ /* 
+  */
+  /* #b{
+    font-weight: 100;
+} 
+#a{
+   font-weight: 200;
+} 
+#c{
+   font-weight: 300;
+} 
+#d{
+   font-weight: 500;
+}  */
+  /* p{
+    font-family: 'Times New Roman', Times, serif;
+  } */
+
+  /* #one{
+    font-size: 35px;
+  } */
+   /* #one{
+    line-height: 50px;
+   } */
+    /* #two{
+        text-transform: uppercase;
+    } */
+
+    /* pratice protblem 2 */
+/* 
+    *{
+        font-family: 'Times New Roman' ;
+    }
+h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+#outer
+{
+    font-size: 25px;
+}
+#inner{
+    font-size: 10px;
+} */
+
+
+/* level2 */
+/* div{
+    height: 100px;
+    width: 100px;
+     background-color: pink;
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: blue; */ 
+    /* border: 2px solid brown;
+
+    
+}
+h1{
+    width: 200px;
+    background-color: aquamarine;
+    border-width: 3px;
+    border-style: dotted;
+    border-color: blueviolet;
+    text-align: center;
+    /* border-radius: 20px; */
+    /* border-radius: 50%; } circle buid */
+/* 
+    #one{
+        height: 100px;
+    width: 100px;
+     background-color: pink;
+     border-width: 3px;
+    border-style: dotted;
+    border-color: blueviolet;
+    padding-left:25px ;
+    margin-top: 50px;
+    }
+
+    #two{
+        height: 100px;
+    width: 100px;
+     background-color: pink;
+     border-width: 3px;
+    border-style: dotted;
+    border-color: blueviolet;
+      padding: 25px; /*all area same padding   */
+      /* margin-top: 50px;
+    }
+    #three{
+        height: 100px;
+    width: 100px;
+     background-color: pink;
+     border-width: 3px;
+    border-style: dotted;
+    border-color: blueviolet;
+    padding: 1px 2px 3px 4px;
+    margin-top: 50px;
+
+    
+    } */
+
+    /* div{
+        height: 100px;
+        width: 100px;
+        border-radius: 50%;
+        background-color: green;
+        border-style: dotted;
+    } */
+   /* div{
+    background-color: pink;
+    display: inline;
+
+   }
+   button{
+    display: block;
+   } */
+    /* div{
+        height: 100px;
+        width: 100px;
+        display: inline-block  ;
+        margin: 50px;
+
+    }
+    #box1{
+        /* display: none; */
+        /* visibility: hidden; */
+        /* background-color: rgba(255, 0, 0, 0.25);
+        
+    } */ 
+
+
+    /* level3 */
+     /* #box1{
+        height: 100px;
+        width:100px;
+        background-color: green;
+        font-size: 10px;
+    }
+    #box2{
+        height: 50px;
+        /* width:50px; */
+          /* width:30% ; /* //parent 30% size */
+         /* background-color: blue;
+         font-size: 2em; */
+         /* 2 times of parents font size */
+         /* width: 5em;  */
+         /* width will be my front isze  2x =20*5*/
+    /* }  */ 
+
+    /* div{
+        height: 100px;
+        width: 100px;
+        background-color: aquamarine;
+        border: solid black;
+        display: inline-block;} */
+
+    
+    /* #box1{
+        position: static;
+        top:50px;
+        z-index: -1;
+    }
+    #box2{
+        position: relative;
+        top:20px; 
+        right: 10px;
+        /* my own border */
+        /* z-index: 3; */
+
+    /* } */
+    /* #box3{
+        /* position: absolute;
+        /* it works omy ancestor also non static now body tag based cahge */
+        /* top:20px;  */
+        /* position: sticky;
+        top :0;
+        z-index: 2;} */
+
+    
+    /* #box4{
+        /* position: fixed;
+        /* right: 30px; */
+         /* it is chage of my brwoes */
+         /* we used it on header or footer */
+         /* bottom: 0px;
+         width: 100vw;  */
+         /* position: fixed;
+         top:0;
+         width: 100%;
+
+    }  */
+      /* body{
+        background-image: url("cat.jpg");
+        background-size: cover;
+      } */
+      /* #box1{
+        background-image: url("cat.jpg");
+         background-size: cover; 
+        /* background-size:contain;
+        background-repeat: no-repeat; */
+        /* background-size: auto; }*/
+        /* div{
+            height: 100px;
+            width: 100px;
+            background-image: url("cat.jpg");
+            background-size: cover;
+            color: aliceblue;
+            position: fixed;
+            right: 0px;
+            top :50px;} */
+            /* body {
+                text-align: center;
+            }
+            
+            #container {
+                width: 600px;
+                height: 300px; /* Adjust height as needed */
+                /* border: 2px solid black;
+                display: flex;
+                flex-direction: row;  */
+               /* wise row  main axis left to right */
+               /* flex-direction:  row-reverse; */
+               /* wise row  main axis right to left */
+               /* flex-direction: column; */
+               /* wise colum axis top to bottom */
+               /* flex-direction: column-reverse; */
+               /* wise colum main axis bottom to top */
+               /* justify-content: flex-start; */
+               /* main axis start direction will not chage */
+               /* justify-content: flex-end; */
+               /* main axis end direction will not change */
+               /* justify-content: center; */
+               /* justify-content: space-around; */
+               /* flex-wrap: wrap; */
+               /* align-items: center; */
+               /* align-content: flex-start;  */
+
+
+               
+            /* } */
+            /* div{
+                height: 100px;
+                width: 200px;
+                display: inline-block;
+                border: 2px solid black;
+            } */
+            
+           
+/*             
+            #box1 { background-color: cyan;
+            }
+            #box2 { background-color: pink; 
+                height: 200px;
+                
+                /* align-self: flex-start; */
+                /* flex-shrink:1 ; */
+                /* }
+            #box3 { background-color: olive;
+               
+                }
+            #box4 { background-color: brown;
+                }
+            #box5 { background-color: purple; */
+                /* align-self: flex-end; */
+               /* } */ 
+
+               /* ul{
+                 background-color: pink;
+                 display: flex;
+                 justify-content: space-evenly;
+               }
+               a{
+                text-decoration: none;
+                color: black;
+               }
+               li{
+                list-style-type: none;
+                display: inline;
+               } */
+
+              /* transion */
+               /* div{ */
+                /* background-color: aquamarine;
+                height: 100px;
+                width: 100px;
+                position: absolute;
+                top: 50px;
+                left:50px; */
+                /* border-radius: 50%; */
+                /* transition-property: all;
+                transition-duration: 2s;
+                transition-timing-function: ease-in;
+                transition-delay: 1s; */
+                /* transition: all 2s ease-in 1s; */
+                /* transform: rotate(270deg); */
+                /* rotate: z 90deg; */
+                /* transform: scale(2); */
+                /* transition: all 2s ease-in; */
+                /* animation-name: coloranimate;
+                animation-duration: 3s; */
+                /* animation-timing-function: ease-in; */
+                /* animation-delay: 5s;
+                animation-iteration-count: infinite;
+                */
+                /* animation-direction: reverse; */
+                /* animation-direction: alternate; */
+               
+
+
+               /* } */
+               /* @keyframes coloranimate { */
+                /* from{ background-color: red;} */
+                /* to{background-color: blueviolet;} */
+                /* from{ left: 0px;
+                    background-color: yellow;
+                }
+                to{left:200x;
+                background-color: blueviolet;} */
+                /* 0%{
+                    
+                    left: 0px;
+                    background-color: red;
+                }
+                50%
+                {
+                    background-color: blue;
+                }
+                100%
+                {  left: 500px;
+                    background-color: black;
+                }
+                
+            } */
+              /* div:hover{
+                background-color: blueviolet;
+                color: white;
+                text-align: center;
+                /* /* transform: scale(2,2);
+                transform: rotate(180deg); */
+                /* transform: translate(100px,200px); */
+                /* transform: translate(-200px,200px);
+                transform: translatex(-200); */
+                /* transform: skew(180deg); */ 
+
+                
+
+              /* } */ 
+              /* div:active{
+                background-color: pink;
+                color: beige;
+              } */
+               .loader{
+                height: 200px;
+                width: 200px;
+                border-radius: 50%;
+                border: 20px solid #AB87FF ;
+                border-top: 20px solid #FFACE4;
+                animation-name: spin;
+                animation-duration: 2s ;
+                animation-timing-function: ease-in;
+                animation-delay: 0s;
+                animation-iteration-count: infinite;
+                animation-direction: normal;
+
+               
+
+               }
+               @keyframes spin {
+                from{
+                    transform: rotate(0deg);
+                }
+                to{
+                    transform: rotate(360deg);
+                }
+
+                
+               }

@@ -1,0 +1,99 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    /* veritcally full scren will take */
+    justify-content: center;
+    align-items: center;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    height:80% ;
+    width: 20%; 
+    /* it will left will take 20% of the width of full scren */
+    justify-content: space-between;
+    padding: 20px;
+}
+.left img{
+    width: 15%;
+}
+.left p{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.middle{
+    width: 40%;
+
+}
+.right{
+    width: 40%;
+    /* total 100% ration divide */
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    border-left: 6px solid black;
+    padding-left: 10px;
+
+}
+.right .text{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+     /* i can also write .text */
+     margin-bottom: 15px;
+}
+#email,#password{
+    width: 90%;
+    height: 75px;
+    box-sizing: border-box;
+    /* to remove the input field origmal boder make an custom one */
+   border: 1px solid lightgray;
+   border-radius: 20px;
+   margin-top: 10px;
+   margin-bottom: 10px;
+   font-size: 25px;
+   padding-left: 10px;
+
+
+}
+#email::placeholder,#password::placeholder{
+    color:blue;
+}
+#loginbutton,#forgetbutton,#createbutton{
+    width: 90%;
+    height: 50px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+#loginbutton{
+    background-color: blue;
+    color: white;
+
+}
+#forgetbutton{
+    background-color: transparent;
+    margin-bottom: 30px;
+}
+#forgetbutton:hover{
+    background-color: rgb(203, 233, 233);
+}
+#createbutton{
+    background-color: transparent;
+    border: 1px solid blue;
+    box-shadow: 20px 20px 10px black;
+    /* to  create shadow horizal vertical and blur */
+
+}
+#createbutton:hover{
+    background-color: rgb(219, 236, 236);
+}
+ 

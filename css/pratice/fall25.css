@@ -1,0 +1,110 @@
+.body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.navbar{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   height: 30%;
+   width: 100vh;
+
+}
+.head{
+    font-size: 30px;
+    font-weight: bold;
+    color: #71ADEC;
+}
+.menu{
+    font-size: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 5px;
+    
+   
+}
+.middle{
+    height: 1000px;
+    width: 100%;
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: row;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    background-color:#ECEFF4 ;
+    height: 1000px;
+    width: 50%;
+    padding-left: 10px;
+    
+    
+}
+.header{
+    margin-bottom: 20px;
+
+}
+.text{
+    font-size: 20px;
+    padding-left: 10px;
+}
+.three{
+    font-size: 15px;
+    /* color: #71ADEC; */
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+li{
+    list-style-type: square;
+    color: #71ADEC;
+    font-size: 20px;
+}
+li::marker{
+    font-size: 30px;
+    color:#50AD50 ;
+    /* to give the box colour inside we use color not background color */
+}
+.bun{
+    display: flex;
+    flex-direction: row;
+    padding-left: 10px;
+}
+.learn,.watch{
+    height: 40px;
+    width: 100px;
+    color: white;
+    font-size: 15px;
+    border-radius: 1px solid white;
+    border-radius: 10px;
+    background-color: #50AD50;
+    
+
+}
+.watch{
+    
+    background-color: white;
+    color: #71ADEC;
+    margin-right: 20px;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 50%;
+    padding-left: 20px;
+   
+}
+.name,.email,.pass,.sub{
+    width: 90%;
+    height: 20px;
+    margin-bottom:20px
+}
+.for{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>click here to print 10 number</p>
+    <br>
+    <button onclick="printten()">Click me</button>
+    <!-- to use the function inside button -->
+    <script>
+     //to write inside an html documant using script
+     document.write("Hello world")
+     //script through html code run
+     document.write("<h1>this is an html header through script</h1>")
+     
+     //variable
+     let name="labiba";
+     document.write(name);
+     //printing in console
+     console.log("your name is "+name);
+
+    //alert ,prompt,confirm,userinput,typecast
+    // let i=10;
+    // let j=prompt("enter an number");
+    // console.log(j);
+    // j=Number(j);
+    // // type cast
+
+    // // let ans=i+j;
+    // // console.log(ans);
+
+
+    // //  alert("this is an alert message")
+    // // confirm("do you really wnna procude");
+
+
+
+    // //conditional statment
+    // if(j==20)
+    // {
+    //     console.log("you have inserted 20");
+    //     document.write("<button>let me</button>")
+    // }
+    // else{
+    //     console.log("you didnot enter 20");
+    // }
+    let i;
+    //if u dotn tyoe cast
+    // i=prompt("enter an number");
+    // if(i=='20'){
+    //         console.log("you have inserted 20");
+    //         document.write("<button>let me</button>");
+    //     }
+    //     else{
+    //         console.log("you did not enter 20");
+    //     }
+
+
+
+
+    //loop
+        // for(let x=1;x<=10;x++)
+        // {
+        //     console.log(x);
+        // }
+
+
+
+        //  function printten()
+        // {
+        //   for(let x=1;x<=10;x++)
+        // {
+        //     console.log(x);
+        //     document.write(x);
+
+        // }
+        // }
+    //    function add(p,q){
+    //     return p+q;
+    //    }
+    //   let sum= add(10,35);
+    //   console.log("ans2="+sum);
+    //   document.write(sum);
+
+
+                      //Array
+
+   let fruits = ["Apple", "Banana", "Mango"]; 
+   document.write("<br>")
+   document.write(fruits[0]);
+   //access by index
+
+   document.write("<br>")
+   //acess/get array len
+   document.write(fruits.length)
+   document.write("<br>")
+   //arry iterate
+   for(let item of fruits){ 
+           document.write(item) 
+            document.write("<br>")
+
+        } 
+       
+            document.write("<br>")
+
+        
+  //add elemnet at end
+ fruits.push("jack fruit")
+ for(let item of fruits){ 
+           document.write(item) 
+            document.write("<br>")
+
+        } 
+        
+        document.write("<br>")
+        //remove last elemt
+        fruits.pop()
+        for(let item of fruits){ 
+           document.write(item) 
+            document.write("<br>")
+
+        } 
+
+        document.write("<br>")
+        //add elemt at beinig
+         fruits.unshift("jackfruit")
+        for(let item of fruits){ 
+           document.write(item) 
+            document.write("<br>")
+
+        } 
+        document.write("<br>")
+        //remove the first elemnt
+        fruits.shift();
+        for(let item of fruits){ 
+           document.write(item) 
+            document.write("<br>")
+
+        } 
+
+        document.write("<br>")
+        fruits.splice(1,2);
+        
+        for(let item of fruits){ 
+           document.write(item) 
+            document.write("<br>")
+
+        } 
+        document.write("<br>")
+       let fruit = ["Apple", "Banana", "Orange"]; 
+fruit.splice(1, 0, "Mango");
+ for(let items of fruit){ 
+           document.write(items) 
+            document.write("<br>")
+
+        } 
+
+        document.write("<br>")
+       
+ let count = 0;
+
+for (let i = 0; i < 3; i++) {
+    let password = prompt("Enter password:");
+
+    if (password === "admin") {
+        alert("Access Granted");
+        break; // stop loop after correct password
+    } else {
+        count++;
+        alert("Access Denied");
+
+        if (count === 3) {
+            alert("Access Blocked");
+        }
+    }
+}
+     
+
+
+
+    </script>
+</body>
+</html>

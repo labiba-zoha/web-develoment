@@ -1,0 +1,122 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+}
+
+.navbar{
+    display: flex;
+    flex-direction:row;
+    height:5%;
+    width: 100%;
+    background-color: rgb(216, 211, 211);
+    justify-content: space-between;
+   
+    
+    
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    margin-left:10px;
+    font-size: large;
+
+   
+}
+.login{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    font-size: larger;
+    
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    height: 90%;
+    width: 100%;
+    background-color: white;
+
+
+}
+.sidebar{
+   display: flex;
+   flex-direction: column;
+   width: 20%;
+   background-color: aqua;
+
+}
+.year{
+   
+    height: 25px;
+    width: 90%;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    padding-left: 10px;
+
+}
+#textarea{
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 10px;
+    width: 80%;
+    margin: 15px;
+}
+button{
+    background: linear-gradient(to right, #0000FF 0%, #0000FF 45%, #FFD700 55%, #FFD700 100%);
+}
+.box{
+    display: flex;
+    flex-direction: column;
+   
+    
+    
+}
+.tablebox{
+    height: 200px;
+    width: 1600px;
+    background-color:white
+     
+}
+.formbox{
+    height: 80%;
+    width: 1600px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+
+}
+table{
+    height: 100px;
+    width: 1400px;
+    padding: 20px;
+    background-color: coral;
+    text-align: center;
+    margin: 20px;
+   
+    
+}
+#signupform{
+    display: block;
+    margin-top: 20px;
+}
+#name,#sid,#email,#pass{
+    width: 90%;
+
+}
+footer{
+    background-color: rgb(54, 87, 3);
+    text-align: center;
+    border: 1px solid rgb(0, 61, 0);
+    padding-bottom:10px;
+    
+}

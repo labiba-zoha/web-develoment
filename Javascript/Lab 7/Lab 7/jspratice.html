@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function abbvertion(text){
+
+            let word=text.split(" ");
+       
+       let abb="";
+       for(let item of word){
+          abb+=item.charAt(0)+"."
+       }
+       document.write(abb);
+        }
+        let text="Labiba Binte Zoha"
+        abbvertion(text);
+
+        let email="johnclerk@gmail.com";
+        let words=email.split("@");
+        let username=words[0].slice(0,4);
+        let hidden=words[0].length-username.length;
+        let part="*".repeat(hidden);
+        let result=username+part+"@"+words[1];
+        document.write(result);
+        let text2="labiba binte zoha"
+        let word2=text2.split(" ");
+        let cappletter=word2.map(x=>x.charAt(0).toUpperCase()+x.slice(1));
+        document.write(cappletter);
+        
+       function swapCaseLoop(str) {
+  let result = "";
+  for (let char of str) {
+    if (char === char.toUpperCase()) {
+      result += char.toLowerCase();
+    } else {
+      result += char.toUpperCase();
+    }
+  }
+  return result;
+}
+      
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.left{
+    display: flex;
+    flex-direction: column;
+    height: 80%;
+    width: 20%;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.left img{
+    width: 15%;
+}
+.left p{
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.middle{
+    width: 40%;
+}
+
+.right{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 40%;
+    justify-content: center;
+}
+
+.text{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 15px;
+}
+
+#email, #password{
+    width: 90%;
+    height: 50px;
+    box-sizing: border-box;
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+
+}
+#email::placeholder, #password::placeholder{
+    font-size: 15px;
+}
+
+#loginButton, #forgotButton, #createButton{
+    width: 90%;
+    height: 50px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#loginButton{
+    background-color:blue;
+    color: white;
+}
+#forgotButton{
+    background-color: transparent;
+    margin-bottom: 30px;
+}
+#forgotButton:hover{
+    background-color: rgb(231, 231, 231);
+}
+#createButton{
+    background-color: transparent;
+    border: 1px solid blue;
+    color: blue;
+    /* box-shadow: 20px 2px 10px black; */
+}
+#createButton:hover{
+    background-color: rgb(231, 231, 231);
+}

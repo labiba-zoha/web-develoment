@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is a html header</h1>
+    <button onclick="printTen()">Click to print 10 numbers</button>
+    <script>
+        document.write("Hello world");
+        document.write("<h1>This is a script header</h1>");
+
+        let name = "Rakib";
+        console.log("Your name is " + name);
+        let i =10;
+        // alert("This is an alert message");
+        // confirm("Do you really want to proceed?");
+        let j =  prompt("Enter a number: ");
+        console.log(j);
+        j = Number(j);
+        let ans = i+j;
+        console.log(ans);
+
+        //if else
+        if(j==20){
+            console.log("you've inserted 20");
+        }else{
+            console.log("You didnt insert 20");
+        }
+
+        //loop
+        /*for(let x = 1; x<=10; x++){
+            console.log(x);
+        }*/
+
+        function printTen(){
+            for(let x = 1; x<=10; x++){
+                console.log(x);
+            }
+        }
+
+        function add(p,q){
+            return p+q;
+        }
+        let ans2 = add(10,35);
+        console.log("Ans2 = "+ ans2);
+
+        let fruits = ["Mango", "Lichi", "Watermelon", "banana"];
+        fruits.splice(2,2);
+        for(let item of fruits){
+            console.log(item);
+        }
+        fruits.sort();
+
+        for(let item of fruits){
+            console.log(item);
+        }
+
+    </script>
+</body>
+</html>

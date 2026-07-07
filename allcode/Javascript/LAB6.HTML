@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>this is html header</h1>
+    <button onclick="printten()">click to print 10 numbers</button>
+    <script>
+        document.write("hello world");
+        // to write inside document->current wepage
+
+        document.write("<h1>this is html header</h1>");
+        // script through html code run
+
+
+        //varibale
+
+    //     let name="labbiba";
+    //     // document.write(name);
+    //     console.log("your name is"+name);
+    //     let i=10;
+    //     // alert("this is an alert messge")
+    //     // confirm("Do you really want to proced");
+
+    //    let j= prompt("enter an number");
+        // user input
+    //     console.log(j);
+    //     j=Number(j);
+    //     //type cast
+    //     let ans=i+j;
+    //     console.log(ans);
+
+
+        // if(j==20){
+        //     console.log("you have inserted 20");
+        //     document.write("<button>let me</button>");
+        // }
+        // else{
+        //     console.log("you did not enter 20");
+        // }
+        // //loop
+        // for(let x=1;x<=10;x++)
+        // {
+        //     console.log(x);
+        // }
+    //     function printten()
+    //     {
+    //       for(let x=1;x<=10;x++)
+    //     {
+    //         console.log(x);
+    //     }
+    //     }
+    //    function add(p,q){
+    //     return p+q;
+    //    }
+    //   let sum= add(10,35);
+    //   console.log("ans2="+sum);
+    //   document.write(sum);
+   
+    //   //array
+    //   let fruits=["mango" ,"lichi","watermelon","organe","jackfruit"];
+    // //   for(let item of fruits){
+    // //     console.log(item);
+    // //   }
+    //   fruits.splice(2,2);
+    //   console.log(fruits);
+  let count = 0;
+
+// for (let i = 0; i < 3; i++) {
+//     let password = prompt("Enter password:");
+
+//     if (password === "admin") {
+//         alert("Access Granted");
+//         break; // stop loop after correct password
+//     } else {
+//         count++;
+//         alert("Access Denied");
+
+//         if (count === 3) {
+//             alert("Access Blocked");
+//         }
+//     }
+// }
+     
+
+// map
+
+// let arr2=[5,10,15,20,25];
+// let result=arr2.map(x =>x*2);
+// document.write(result);
+// let fruits=["apple","mango"];
+// let upperfruits=fruits.map(x=>x.toLocaleUpperCase());
+// document.write("<br>");
+// document.write(upperfruits)
+
+//fillter
+// let num=[1,2,3,4,5,6];
+// let even=num.filter(x =>x%2==0);
+// document.write(even);
+
+// let words=["apple","banaba","kiwi"];
+// let longwords=words.filter(x=>x.length>5);
+// document.write(longwords);
+
+// let arr2=[5,10,15,20,25];
+// let blacklist=[10,20];
+// let fill=arr2.filter(x=>!blacklist.includes(x));
+// document.write(fill);
+// arr2.forEach(x=>console.log(x));
+
+// let word="i am labiba";
+// console.log(word.slice(2,4));
+// console.log(word.slice(5));
+// let words = "This,is,a,sentence This This This This";
+// console.log(words.replace("This","labiba"));
+// console.log(words.replaceAll("This","labiba"));
+// console.log(words.includes("This"));
+// let meow=words.split("This");
+// let meow2=words.split(" ");
+// console.log(meow);
+// console.log(meow2);
+// console.log(words.lastIndexOf("This"));
+// //to sort numbers in array
+// let temp = [5,1,2,115,26,53];
+// console.log(temp.sort((a,b)=>a-b));
+
+
+// //array of object
+// let people = [
+//     {name: "A", age: 21},
+//     {name: "B", age: 16},
+//     {name: "C", age: 52}
+// ];
+
+// let adult = people.filter(x => x.age>=18);
+// console.log(adult);
+
+// pratice1
+let text="hello i am labiba"
+function spiling(name){
+    words=name.split(" ");
+    return words;
+
+    
+
+
+}
+maintext=spiling(text);
+console.log(maintext);
+
+function extract(name){
+    words=name.slice(0,4);
+    return words
+
+}
+console.log(extract("labiba"));
+
+
+function abbreviation(name){
+    let ans = "";
+    let words = name.split(" ");
+    for(let x of words){
+        ans=ans+ x.charAt(0)+ ".";
+    }
+    return ans;
+}
+console.log(abbreviation("Mahmudul Hasan"));
+
+function hidepassword(name){
+    let words=name.split("@");
+    let usename=words[0].slice(0,4);
+    //  console.log(words[1]);
+ let hidden=words[0].length-usename.length
+ let part="*".repeat(hidden);
+ let result=usename+part+"@"+words[1];
+ return result;
+    
+
+
+}
+console.log(hidepassword("johnclerk@gmail.com"));
+
+
+
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>
